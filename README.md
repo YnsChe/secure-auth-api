@@ -1,9 +1,9 @@
 ## Project Overview
 
 The project is being developed in three main stages:
-1. **Build**: Build and test the authentication system and establish a solid baseline.
+1. **Build**: Build and test the authentication system and establish a solid baseline. (DONE ✅)
 
-2. **Offensive Security**: Use the API as a security lab and try to find weaknesses in areas such as authentication, authorization, input validation, JWT handling, rate limiting, and business logic.
+2. **Offensive Security**: Use the API as a security lab and try to find weaknesses in areas such as authentication, authorization, input validation, JWT handling, rate limiting, and business logic. (In Progress ⏳)
 
 3. **Defensive Security**: Analyze the vulnerabilities found during testing, implement appropriate fixes, and add tests to make sure the vulnerabilities cannot easily return.
 
@@ -14,7 +14,7 @@ The idea is to go through the cycle of: Build → Attack → Fix → Retest
 The main goals of this project are to:
 - Build a clean authentication API with FastAPI
 - Learn and apply common authentication and authorization concepts
-- Practice offensice security skills
+- Practice offensive security skills
 - Learn to identify, exploit and fix vulnerabilities
 
 *The project is intended as a learning project and is not designed as a production authentication service.*
@@ -115,7 +115,7 @@ Register
 POST /register/
 Content-Type: application/json
 {
-"username": "testuser"
+"username": "testuser",
 "password": "testpassword"
 }
 ```
@@ -124,7 +124,7 @@ Login
 POST /login/
 Content-Type: application/json
 {
-"username": "testuser"
+"username": "testuser",
 "password": "testpassword"
 }
 ```
